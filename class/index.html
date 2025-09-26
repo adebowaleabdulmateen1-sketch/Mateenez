@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Javascript const<h2>
+     <p>Declaring a constant arrray does NOT make the elements unchangeable:
+     </p>
+     <p id="memo"></p>
+
+<h1>JavaScript Operators</h1>
+<h2>The Assignment (=) Operator</h2>
+
+
+<p id="demo"></p>
+<h1>JavaScript String Operators</h1>
+<h2>The + Operator</h2>
+<p>The + operator concatenates (adds) strings.</p>
+
+<p id="remo"></p>
+
+
+
+<script>
+     // Create an Array:
+        const cars = ["Saab", "Volvo", "BMW"];
+
+        // Change an element: 
+        cars[0] =  "Toyota";
+
+        // Add an element:
+        cars.push("Audi") 
+
+       //Display the  Array:
+         document.getElementById("memo").innerHTML = cars;
+// Assign the value 5 to x
+let x = 5;
+// Assign the value 2 to y
+let y = 2;
+// Assign the value x + y to z
+let z = x + y;
+// Display z
+document.getElementById("demo").innerHTML = "The sum of x + y is: "+ z;
+let text1 = "John";
+let text2 = "Doe";s
+let text3 = text1 + " " + text2;
+document.getElementById("demo").innerHTML = text3;
+</script>
+   
+
+
+</body>
+</html>
+
+
+<!-- <!DOCTYPE html>
+<html>
+<body>
+
+<h2>What Can JavaScript Do?</h2>
+
+<p>JavaScript can change HTML attribute values.</p>
+
+<p>In this case JavaScript changes the value of the src (source) attribute of an image.</p>
+
+<button onclick="document.getElementById('myImage').src='pic_bulbon.gif'">Turn on the light</button>
+
+<img id="myImage" src="pic_bulboff.gif" style="width:100px">
+
+<button onclick="document.getElementById('myImage').src='pic_bulboff.gif'">Turn off the light</button>
+
+</body>
+</html> -->
+
+

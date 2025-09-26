@@ -1,0 +1,93 @@
+.navbar-nav{
+    display: flex;
+    margin-left: 250px;
+    gap: 20px;
+}
+
+.d-flex{
+    margin-left: 120px;
+}
+#banner{
+    background-color: #730099;
+}
+#col{
+    color: white;
+    align-content: center;
+}
+
+#button{
+    border-color: white;
+    color: white;
+}
+
+.flash{
+    background-color: white;
+    border: none;
+    margin-left: 400px;
+    margin-top: 20px;
+}
+
+.row{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.Deal{
+    color: #9D9D9D;
+}
+.count{
+    font-weight: bold;
+}
+.time{
+    color: #9D9D9D;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+.min{
+    padding-left: 14px;
+    padding-right: 14px;
+}
+
+#row{
+    gap: 10px;
+    /* width: 350px ; */
+}
+
+#iphone{
+    border: solid;
+    border-radius: 8px;
+    padding: 10px;
+    border-color: #ebe6e6;
+    box-shadow: #C4C4C4;
+    padding-top: 30px;
+    padding-bottom: 40px;
+    max-width: 260px;
+    
+}
+.hop1{
+    width: 200px;
+}
+#hop{
+    border-radius: 8px;
+}
+.hop{
+    background: none;
+    border: solid;
+    border-width: 1px;
+    border-radius: 5px;
+}
+#hop2{
+    width: 200px;
+    border-radius: 8px;
+    background-color: #F9F9F9;
+}
+#hop3{
+    border-radius: 8px;
+background-color:#EAEAEA
+}
+.hop3{
+ width: 200px;
+}
+
+#conta {
+    
+}
